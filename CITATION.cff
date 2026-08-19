@@ -12,7 +12,7 @@ authors:
     given-names: Junya
     affiliation: "Faculty of Economics, Toyo University"
     email: inose@toyo.jp
-repository-code: "https://github.com/REPLACE_WITH_USERNAME/spectral-approximate-aggregation"
+repository-code: "https://github.com/junyainose/spectral-approximate-aggregation"
 version: "1.0.0"
 date-released: "2026-08-10"
 preferred-citation:
